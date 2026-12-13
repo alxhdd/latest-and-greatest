@@ -5,11 +5,11 @@
 Part of my [portfolio](https://alxhdd.com) automation system. A GitHub Action scans all my repos for `portf.json` files and surfaces the one with the most recent commit into `latest.json`.
 
 ### 🚀 Currently Working On
-**Project:** [OP-Coach](https://github.com/alxhdd/op-coach-app)
+**Project:** [Daimonion](https://daimonion.dev)
 
-A One Piece TCG deck builder and AI trainer. Build your crew, practise against meta decks, and improve with evidence-backed turn coaching.
+Your command center for every AI tool. Frictionless. Entirely yours. Work in Claude Code, Codex or Grok, or all three at once: what one learns, they all know.
 
-_Last synced: 2026-12-12 UTC_
+_Last synced: 2026-12-13 UTC_
 
 ---
 
