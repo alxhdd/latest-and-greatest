@@ -5,11 +5,11 @@
 Part of my [portfolio](https://alxhdd.com) automation system. A GitHub Action scans all my repos for `portf.json` files and surfaces the one with the most recent commit into `latest.json`.
 
 ### 🚀 Currently Working On
-**Project:** [Daimonion](https://daimonion.dev)
+**Project:** [Daimonion Adapters](https://daimonion.dev)
 
-Your command center for every AI tool. Frictionless. Entirely yours. Work in Claude Code, Codex or Grok, or all three at once: what one learns, they all know.
+The part of Daimonion that lives on your machine. Run it once and Daimonion stays wired into your AI tools: every session, in every tool, has your kernel behind it without you lifting a finger.
 
-_Last synced: 2026-12-29 UTC_
+_Last synced: 2026-12-30 UTC_
 
 ---
 
